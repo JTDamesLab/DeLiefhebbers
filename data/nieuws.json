@@ -1,94 +1,124 @@
 {
-  "laatste_update": "2026-12-01T23:32:05.325331+00:00",
+  "laatste_update": "2026-12-03T04:40:38.664749+00:00",
   "aantal_items": 20,
   "items": [
     {
-      "titel": "AD Voetbalpodcast | ‘Cambuur zou zomaar de verrassing van dit bekertoernooi kunnen worden’",
-      "samenvatting": "De AD Voetbalpodcast staat vandaag in het teken van bekervoetbal, al bleven de grote stunts uit. Daarnaast ook aandacht voor de Oranje Vrouwen die hun tickets voor het WK in Brazilië wel kunnen boeken.",
+      "titel": "Wereldgoal zorgt voor uitschakeling Como in Coppa Italia",
+      "samenvatting": "Op woensdag kon de voetballiefhebber zijn geluk weer op met een gemêleerd programma. Met drie wedstrijden in de Eurojackpot KNVB Beker, enorm veel actie in de Premier League en als klap op de vuurpijl Barcelona - Atlético Madrid viel er weer genoeg te beleven. Lees alle hoogtepunten terug in deze...",
+      "bron": "VI",
+      "link": "https://www.vi.nl/nieuws/wereldgoal-zorgt-voor-uitschakeling-como-in-coppa-italia",
+      "datum": "2026-12-02T22:57:15+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Fortuna presteert zonder speciaal bekertenue en verrast FC Twente",
+      "samenvatting": "Fortuna Sittard heeft woensdagavond voor een verrassing gezorgd door FC Twente in de tweede ronde uit te schakelen in de Eurojackpot KNVB Beker. De nummer twee van de Eredivisie ging in Limburg ten onder, terwijl de thuisploeg behoorlijk wat krachten miste.",
+      "bron": "VI",
+      "link": "https://www.vi.nl/nieuws/fortuna-presteert-zonder-speciaal-bekertenue-en-verrast-fc-twente",
+      "datum": "2026-12-02T21:58:26+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Quick Boys verlaat tegen FC Eindhoven het bekertoernooi met tweemaal rood op zak",
+      "samenvatting": "Quick Boys is er niet in geslaagd om zich opnieuw onder de stuntamateurclubs te voegen in de Eurojackpot KNVB Beker. FC Eindhoven rekende woensdagavond in de tweede ronde af met de club die twee seizoenen geleden nog een wonderlijk bekeravontuur beleefde.",
+      "bron": "VI",
+      "link": "https://www.vi.nl/nieuws/quick-boys-verlaat-tegen-fc-eindhoven-het-bekertoernooi-met-tweemaal-rood-op-zak",
+      "datum": "2026-12-02T21:02:02+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Bredere selectie bezorgt Heerenveen unieke mijlpaal",
+      "samenvatting": "SC Heerenveen bekerde woensdagavond door in de Eurojackpot KNVB Beker. Amateurclub De Treffers ging voor de bijl in het Abe Lenstra Stadion, maar misschien nog wel bijzonderder is de reeks van de laatste wedstrijden van de Friezen. Robin Veldman en zijn ploeg voetbalden een unicum bij elkaar voor...",
+      "bron": "VI",
+      "link": "https://www.vi.nl/nieuws/bredere-selectie-bezorgt-heerenveen-unieke-mijlpaal",
+      "datum": "2026-12-02T20:55:26+00:00",
+      "categorie": "oranje",
+      "hot": true,
+      "is_social": false
+    },
+    {
+      "titel": "Real Madrid loopt na stroeve start over Real Sociedad heen",
+      "samenvatting": "Real Madrid heeft woensdag na een moeizame eerste helft simpel Real Sociedad opzij gezet in La Liga. Toen Eduardo Camavinga de ban had gebroken, was het snel gedaan met het verzet van de Basken. José Mourinho liet Denzel Dumfries tien minuten voor tijd invallen, toen het al 0-4 stond.",
+      "bron": "VI",
+      "link": "https://www.vi.nl/nieuws/real-madrid-loopt-na-stroeve-start-over-real-sociedad-heen",
+      "datum": "2026-12-02T19:54:56+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Twente strandt bij Fortuna, Heerenveen en FC Eindhoven langs topamateurs in de beker",
+      "samenvatting": "FC Twente is uitgeschakeld in de tweede ronde van de KNVB-beker. De nummer twee van de eredivisie verloor op bezoek bij Fortuna Sittard, de nummer zeven, door een doelpunt van Anthony Descotte: 1-0. FC Eindhoven en sc Heerenveen plaatsten zich net als Fortuna voor de achtste finales van de KNVB-b...",
+      "bron": "NOS Voetbal",
+      "link": "https://nos.nl/l/2642011",
+      "datum": "2026-12-02T19:45:27+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Clarence Seedorf en Memphis Depay maken zich op voor laatste speelronde Brazilië: zo staat het ervoor",
+      "samenvatting": "Komende nacht speelt Corinthians de laatste wedstrijd van het Braziliaanse voetbalseizoen. De ploeg van coach Clarence Seedorf en Memphis Depay kan in theorie nog degraderen, maar kan zich óók nog plaatsen voor de Zuid-Amerikaanse variant op de Europa League. Zo staat het ervoor.",
       "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/ad-voetbalpodcast-cambuur-zou-zomaar-de-verrassing-van-dit-bekertoernooi-kunnen-worden~a42af5cd9/",
-      "datum": "2026-12-01T23:03:00+00:00",
+      "link": "https://www.ad.nl/voetbal/clarence-seedorf-en-memphis-depay-maken-zich-op-voor-laatste-speelronde-brazilie-zo-staat-het-ervoor~acdceaac/",
+      "datum": "2026-12-02T15:00:00+00:00",
       "categorie": "oranje",
       "hot": false,
       "is_social": false
     },
     {
-      "titel": "Inter bekert door, Coventry herhaalt reeks uit 1999",
-      "samenvatting": "De tweede ronde van de Eurojackpot KNVB Beker ging dinsdag van start met vier wedstrijden. Onder meer SC Cambuur, Willem II, Excelsior en Go Ahead Eagles kwamen in actie. Daarnaast speelde het Nederlands vrouwenelftal een belangrijk WK-kwalificatieduel. Lees alles terug in deze VI Live.",
-      "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/vi-live-zes-duels-in-knvb-beker-oranje-vrouwen-spelen-belangrijk-duel",
-      "datum": "2026-12-01T22:54:48+00:00",
+      "titel": "Quick Boys ziet promotie wel zitten: 'Wij hebben meer te bieden dan menig profclub'",
+      "samenvatting": "Quick Boys speelt vanavond in de tweede ronde van het KNVB-bekertoernooi tegen eerstedivisieclub FC Eindhoven en voorzitter Bart van Kruistum weet het zeker: \"Wij hebben meer te bieden dan menig club in de Keuken Kampioen Divisie.\" Daarmee is zijn punt direct gemaakt. Nederland beschikt al decenn...",
+      "bron": "NOS Voetbal",
+      "link": "https://nos.nl/l/2641940",
+      "datum": "2026-12-02T10:20:27+00:00",
       "categorie": "oranje",
       "hot": false,
       "is_social": false
     },
     {
-      "titel": "De Leeuw onverwachte bekerheld voor 'zijn' Willem II: 'Dat maakt het extra mooi'",
-      "samenvatting": "Het geplaagde Willem II kreeg dinsdagavond eindelijk weer eens een opsteker. In de KNVB Beker werd er in een echte bekerthriller afgerekend met Excelsior , met een onverwachte held. Vierde doelman Karst de Leeuw viel in en behoedde zijn ploeg voor weer een snelle bekeruitschakeling.",
-      "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/de-leeuw-onverwachte-bekerheld-voor-zijn-willem-ii-dat-maakt-het-extra-mooi",
-      "datum": "2026-12-01T22:41:24+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Wiegman met Engeland dicht bij plaatsing voor WK na zege op Oekraïne",
-      "samenvatting": "In dit blog volgen we alle ontwikkelingen in het vrouwenvoetbal. We besteden onder meer aandacht aan de Eurojackpot Vrouwen Eredivisie, de Europese toernooien en het Nederlands elftal.",
-      "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/wiegman-met-engeland-dicht-bij-plaatsing-voor-wk-na-zege-op-oekraine",
-      "datum": "2026-12-01T22:23:26+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "NAC dendert door onder Kruys: 'Geef duidelijkheid en verantwoordelijkheid'",
-      "samenvatting": "NAC heeft sinds 11 september niet meer verloren. In de Eurojackpot KNVB Beker voegde de Keuken Kampioen Divisie-club tegen Genemuiden een nieuwe zege aan de reeks toe en dus kijkt trainer Rick Kruys voldaan naar de prestaties van zijn team. Aanstaande zondag wacht een thuiswedstrijd tegen zijn ou...",
-      "bron": "VI",
-      "link": "https://www.vi.nl/video/nac-dendert-door-onder-kruys-geef-duidelijkheid-en-verantwoordelijkheid",
-      "datum": "2026-12-01T22:17:06+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Mo Nassoh laat NAC-fans genieten: 'Dat is echt een wapen'",
-      "samenvatting": "Mo Nassoh opende de score voor NAC Breda tegen Genemuiden met een schitterende vrije trap. Dat was de opmaat naar een 5-1-overwinning in de Eurojackpot KNVB Beker en dus heerst er tevredenheid bij de Marokkaanse spelmaker van de nummer twee uit de Keuken Kampioen Divisie. Na afloop van de wedstri...",
-      "bron": "VI",
-      "link": "https://www.vi.nl/video/mo-nassoh-laat-nac-fans-genieten-dat-is-echt-een-wapen",
-      "datum": "2026-12-01T22:14:50+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "NAC en Almere rekenen af met Derde Divisionisten en bekeren verder",
-      "samenvatting": "NAC Breda en Almere City FC gaan vrijdag de koker in bij de loting voor de achtste finales van de KNVB Beker. De Eerste Divisionisten rekenden dinsdagavond allebei gemakkelijk af met een opponent uit de Derde Divisie in de tweede ronde van het bekertoernooi.",
-      "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/nac-en-almere-rekenen-af-met-derde-divisionisten-en-bekeren-verder",
-      "datum": "2026-12-01T22:12:09+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Purmersteijn stunt weer in de beker, heldenrol voor vierde keeper Willem II",
-      "samenvatting": "Purmersteijn, Willem II en Go Ahead Eagles zijn van de partij in de achtste finale van de KNVB Beker. Met name die eerste ploeg is een grote verrassing: dinsdag rekende de Derde Divisionist in een heuse penaltythriller af met AFC. Ook in Tilburg zo'n penaltythriller, waarin Willem II Excelsior ve...",
-      "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/purmersteijn-stunt-weer-in-de-beker-heldenrol-voor-vierde-keeper-willem-ii",
-      "datum": "2026-12-01T22:12:01+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Purmersteijn bekert verder na chaotische penaltyserie in amateurclash, Gladon loodst NAC langs Genemuiden",
-      "samenvatting": "De tweede ronde van de Eurojackpot KNVB Beker is dinsdagavond van start gegaan. Cambuur boog een achterstand om tegen RKC en won met 1-2. Ook NAC en Almere City zijn zeker van de volgende ronde. Bij Willem II-Excelsior waren er heel veel strafschoppen nodig: de Tilburgers namen die beter en beker...",
+      "titel": "Vreugde-explosie na gestopte penalty in beker, maar feest blijkt voorbarig: ‘Te gek voor woorden’",
+      "samenvatting": "Derdedivisionist Purmersteijn zorgde voor een ministunt door tweededivisionist AFC uit te schakelen in de tweede ronde van de Eurojackpot KNVB Beker. Dat gebeurde na een opmerkelijke penaltyreeks: het feestje werd onderbroken, maar Purmersteijn bekerde alsnog verder.",
       "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/purmersteijn-bekert-verder-na-chaotische-penaltyserie-in-amateurclash-gladon-loodst-nac-langs-genemuiden~ad8593dd/",
-      "datum": "2026-12-01T22:04:00+00:00",
+      "link": "https://www.ad.nl/voetbal/vreugde-explosie-na-gestopte-penalty-in-beker-maar-feest-blijkt-voorbarig-te-gek-voor-woorden~ad8593dd/",
+      "datum": "2026-12-02T07:40:00+00:00",
       "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Heldenrol in penaltyserie voor ingevallen doelman Willem II: ‘Ik had het nog nooit gedaan’",
+      "samenvatting": "Karst de Leeuw beleefde dinsdag een bijzondere avond. De 22-jarige doelman van Willem II viel in de wedstrijd tegen Excelsior in de Eurojackpot KNVB Beker na rust in en eiste vervolgens een hoofdrol op in de gewonnen strafschoppenserie.",
+      "bron": "AD Voetbal",
+      "link": "https://www.ad.nl/voetbal/heldenrol-in-penaltyserie-voor-ingevallen-doelman-willem-ii-ik-had-het-nog-nooit-gedaan~aacc1cca/",
+      "datum": "2026-12-02T07:34:00+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Bondscoach Arjan Veurink kraakt ontvangst van Oranje Leeuwinnen in Domzale: geen kleedkamers, wel vrieskou",
+      "samenvatting": "Arjan Veurink heeft zich gisteren na afloop van de gewonnen WK-kwalificatiewedstrijd tegen Slovenië (1-4) nog kritisch uitgelaten over de omstandigheden. In de vrieskou in Domzale werden de Oranje Leeuwinnen slecht ontvangen. „Het moet wel een keer gezegd worden, vind ik.”",
+      "bron": "AD Voetbal",
+      "link": "https://www.ad.nl/voetbal/bondscoach-arjan-veurink-kraakt-ontvangst-van-oranje-leeuwinnen-in-domzale-geen-kleedkamers-wel-vrieskou~a146b515/",
+      "datum": "2026-12-02T07:04:00+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Oud-topman Belgische bond spreekt zich uit over mislukt WK-bid: 'Schandalig verhaal'",
+      "samenvatting": "Hij was niet in Bangkok. Heeft het niet met eigen ogen zien gebeuren. Toch wil Manu Leroy de stilte doorbreken rond de mislukte campagne van België, Nederland en Duitsland om het WK voetbal bij de vrouwen van volgend jaar te organiseren. \"Als iedereen altijd blijft zwijgen, gaat er wellicht ook n...",
+      "bron": "NOS Voetbal",
+      "link": "https://nos.nl/l/2641906",
+      "datum": "2026-12-02T06:00:01+00:00",
+      "categorie": "algemeen",
       "hot": false,
       "is_social": false
     },
@@ -98,16 +128,6 @@
       "bron": "NOS Voetbal",
       "link": "https://nos.nl/l/2641878",
       "datum": "2026-12-01T19:49:42+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Cambuur voorkomt verlenging op het nippertje en knikkert RKC uit de beker",
-      "samenvatting": "Cambuur heeft dinsdagavond RKC Waalwijk uitgeschakeld in de KNVB Beker. Op bezoek in Waalwijk speelde de Eredivisionist niet groots, maar het kreeg de Brabantse gastheer laat in de wedstrijd wel op de knieën. Vrijdag horen de Friezen wie ze in de volgende ronde treffen.",
-      "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/cambuur-voorkomt-verlenging-op-het-nippertje-en-knikkert-rkc-uit-de-beker",
-      "datum": "2026-12-01T19:39:49+00:00",
       "categorie": "oranje",
       "hot": false,
       "is_social": false
@@ -138,16 +158,6 @@
       "bron": "NOS Voetbal",
       "link": "https://nos.nl/l/2641867",
       "datum": "2026-12-01T18:58:58+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Oranje Leeuwinnen met één been op WK na ruime zege in Slovenië",
-      "samenvatting": "De Oranje Leeuwinnen zijn dicht bij plaatsing voor het WK. Nadat eerder Hongarije werd uitgeschakeld in de play-offs , won Nederland dinsdag in de heenwedstrijd van het tweeluik met Slovenië met 1-4.",
-      "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/oranje-leeuwinnen-met-een-been-op-wk-na-ruime-zege-in-slovenie",
-      "datum": "2026-12-01T17:59:20+00:00",
       "categorie": "oranje",
       "hot": false,
       "is_social": false
@@ -190,16 +200,6 @@
       "datum": "2026-12-01T12:11:49+00:00",
       "categorie": "oranje",
       "hot": true,
-      "is_social": false
-    },
-    {
-      "titel": "Frenkie de Jong met kuitblessure voorlopig aan de kant bij FC Barcelona",
-      "samenvatting": "Frenkie de Jong komt dit kalenderjaar niet meer in actie. De 29-jarige middenvelder van FC Barcelona liep zondag in de uitwedstrijd bij Deportivo La Coruña (1-5 winst) een spierblessure op, die hem naar verwachting minstens een maand aan de kant houdt.",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/frenkie-de-jong-met-kuitblessure-voorlopig-aan-de-kant-bij-fc-barcelona~a5a89801/",
-      "datum": "2026-12-01T11:53:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
       "is_social": false
     }
   ]
