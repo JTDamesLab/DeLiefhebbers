@@ -1,175 +1,115 @@
 {
-  "laatste_update": "2026-12-06T14:13:43.507158+00:00",
-  "aantal_items": 17,
+  "laatste_update": "2026-12-07T16:43:06.277018+00:00",
+  "aantal_items": 11,
   "items": [
     {
-      "titel": "Acht vraagstukken bij de Oranje Leeuwinnen richting het WK",
-      "samenvatting": "Oranje is er komende zomer bij op het WK . Bondscoach Arjan Veurink voldeed aan zijn eerste opdracht. Hij heeft nu ruim een half jaar de tijd om antwoorden op diverse vragen te vinden. In Brazilië zal blijken of de Leeuwinnen (weer) tot de wereldtop behoren.&nbsp;",
+      "titel": "Poolse ADO-fans rijden 1000 kilometer naar Den Haag, maar komen bedrogen uit",
+      "samenvatting": "Bij Gustaw, Jan en Marcin uit Polen stond er al heel lang iets bovenaan hun bucketlist: een wedstrijd bijwonen van ADO Den Haag. Het trio reed afgelopen weekend duizend kilometer naar Den Haag om het duel met Excelsior te kunnen bijwonen. Het bleek voor niets. Na de lunch kreeg het trio te horen ...",
       "bron": "VI",
-      "link": "https://www.vi.nl/pro/acht-vraagstukken-bij-de-oranje-leeuwinnen-richting-het-wk",
-      "datum": "2026-12-06T11:59:35+00:00",
+      "link": "https://www.vi.nl/nieuws/poolse-ado-fans-rijden-1000-kilometer-naar-den-haag-maar-komen-bedrogen-uit",
+      "datum": "2026-12-07T16:40:17+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Napoli eert clublegende Hamsik tijdens viering 100-jarig bestaan",
+      "samenvatting": "Hij is al bijna acht jaar weg en beëindigde in 2023 zijn loopbaan, maar in Napels zijn ze Marek Hamsik nog lang niet vergeten. De Slowaakse voetbalicoon keerde zaterdag voor even terug in Stadio Diego Armando Maradona, waar hij werd geëerd. Napoli vierde het honderdjarig bestaan, maar verloor uit...",
+      "bron": "VI",
+      "link": "https://www.vi.nl/nieuws/napoli-eert-clublegende-hamsik-tijdens-100-jarig-bestaan",
+      "datum": "2026-12-07T16:36:20+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Nederlands elftal speelt kwartfinale tegen Portugal in Rotterdam, precies op de 90ste verjaardag van de Kuip",
+      "samenvatting": "Het Nederlands elftal speelt de kwartfinale van de Nations League tegen Portugal in stadion de Kuip in Rotterdam. Dat laat de KNVB maandag weten. De wedstrijd is op zaterdag 27 maart om 20.45 uur. Die dag viert de Kuip zijn 90ste verjaardag.",
+      "bron": "AD Voetbal",
+      "link": "https://www.ad.nl/voetbal/nederlands-elftal-speelt-kwartfinale-tegen-portugal-in-rotterdam-precies-op-de-90ste-verjaardag-van-de-kuip~a1f1eaf4/",
+      "datum": "2026-12-07T11:36:00+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Oranjevrouwen vallen net buiten pot één tijdens WK-loting en treffen topland",
+      "samenvatting": "De Oranjevrouwen moeten het aankomende zomer op het WK voetbal in Brazilië in de groepsfase sowieso opnemen tegen een topland. Wereldvoetbalbond FIFA maakte vandaag bekend dat Oranje in pot twee zit bij de WK-loting. De potindeling is gebaseerd op de FIFA-wereldranglijst, die vandaag door de bond...",
+      "bron": "NOS Voetbal",
+      "link": "https://nos.nl/l/2642699",
+      "datum": "2026-12-07T10:48:06+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Louis van Gaal in de bres voor vrijwilligers: ‘Sportverenigingen kunnen niet zonder’",
+      "samenvatting": "Steeds meer sportclubs hebben moeite met het vinden van nieuwe vrijwilligers. Om dat probleem aan te pakken begint maandag 7 december de campagne ‘Rondje Waardering’ van KNVB en Heineken. Louis van Gaal - boegbeeld van de actie – weet hoe belangrijk het onbetaalde werk is: „Vrijwilligers vormen d...",
+      "bron": "AD Voetbal",
+      "link": "https://www.ad.nl/sport/louis-van-gaal-in-de-bres-voor-vrijwilligers-sportverenigingen-kunnen-niet-zonder~ade6a364/",
+      "datum": "2026-12-07T09:00:00+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Feyenoord evenaart slechtste reeks in clubgeschiedenis, spits in voetsporen Ove Kindvall en Luuk de Jong",
+      "samenvatting": "PSV en Ajax boekten een zege, Feyenoord ging pijnlijk onderuit bij Willem II. Wat gebeurde er nog meer op de velden? We zetten de opvallendste feitjes volgens databureau Opta op een rij.",
+      "bron": "AD Voetbal",
+      "link": "https://www.ad.nl/voetbal/feyenoord-evenaart-slechtste-reeks-in-clubgeschiedenis-spits-in-voetsporen-ove-kindvall-en-luuk-de-jong~a111fd96/",
+      "datum": "2026-12-07T06:29:20+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Loting EK-kwalificatie kan bondscoach Xavi wel bekoren: ‘Het had slechter gekund’",
+      "samenvatting": "Het Nederlands elftal kent z’n twee mogelijke routes richting het EK van 2028. Op het ene pad vormt Noord-Ierland op papier de zwaarste horde. Een andere route loopt via Slovenië en IJsland. Pas in maart 2027 weet bondscoach Xavi wat het precies wordt.",
+      "bron": "AD Voetbal",
+      "link": "https://www.ad.nl/voetbal/loting-ek-kwalificatie-kan-bondscoach-xavi-wel-bekoren-het-had-slechter-gekund~a4c8c9f1/",
+      "datum": "2026-12-06T21:00:00+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Oranje loot gunstig voor kwalificatie EK: Slovenië of Noord-Ierland sterkste tegenstander",
+      "samenvatting": "Het Nederlands elftal heeft op het oog gunstig geloot voor de kwalificatie voor het EK in 2028. Oranje treft Slovenië of Noord-Ierland als op papier sterkste tegenstander. Slovenië is de nummer 49 van de wereldranglijst, Noord-Ierland de nummer 63. Nederland staat zelf negende. Omdat Nederland zi...",
+      "bron": "NOS Voetbal",
+      "link": "https://nos.nl/l/2642625",
+      "datum": "2026-12-06T18:03:31+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Gunstige loting voor Oranje in EK-kwalificatie, exacte groep hangt af van resultaat in kwartfinale Nations League",
+      "samenvatting": "Het Nederlands elftal kent de mogelijke tegenstanders in de kwalificatie voor het EK voetbal 2028. Oranje komt in groep C of G, afhankelijk van het resultaat in de kwartfinales van de Nations League.",
+      "bron": "AD Voetbal",
+      "link": "https://www.ad.nl/voetbal/gunstige-loting-voor-oranje-in-ek-kwalificatie-exacte-groep-hangt-af-van-resultaat-in-kwartfinale-nations-league~ae2723f4/",
+      "datum": "2026-12-06T17:50:00+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Heerenveen-trainer Veldman prijst Makkelie en De Jong: 'Ga er maar eens tussen staan'",
+      "samenvatting": "\"Voetbaltechnisch en voetbalinhoudelijk doodzonde\", noemde sc Heerenveen-trainer Robin Veldman de acties vanuit het SC Cambuur-vak tijdens de Friese derby. Veldman prees scheidsrechter Danny Makkelie, die de wedstrijd toch uit liet spelen met een 2-1 overwinning voor Heerenveen als resultaat. Ook...",
+      "bron": "NOS Voetbal",
+      "link": "https://nos.nl/l/2642583",
+      "datum": "2026-12-06T15:19:22+00:00",
       "categorie": "oranje",
       "hot": false,
       "is_social": false
     },
     {
       "titel": "ADO-Excelsior afgelast vanwege besmettelijk virus bij ploeg uit Rotterdam",
-      "samenvatting": "De wedstrijd ADO Den Haag - Excelsior Rotterdam gaat niet door omdat Excelsior te veel zieken in de selectie heeft. Het gaat om een besmettelijk virus. De wedstrijd stond gepland op zondag 16.45 uur. De KNVB maakt later bekend wanneer deze wedstrijd gaat worden ingehaald. Excelsior speelde afgelo...",
+      "samenvatting": "De eredivisiewedstrijd ADO Den Haag-Excelsior Rotterdam gaat zondag niet door omdat Excelsior te veel zieken in de selectie heeft. Het gaat om een besmettelijk virus. De wedstrijd stond gepland om 16.45 uur. De KNVB maakt later bekend wanneer deze wedstrijd gaat worden ingehaald. Excelsior speeld...",
       "bron": "NOS Voetbal",
       "link": "https://nos.nl/l/2642548",
       "datum": "2026-12-06T11:38:47+00:00",
       "categorie": "oranje",
       "hot": true,
-      "is_social": false
-    },
-    {
-      "titel": "Leeds floreert aan de hand van uitblinkende spits: 'Ik was al afgeschreven'",
-      "samenvatting": "Het zijn moderne hoogtijdagen voor Leeds United. De Engelse topclub van weleer won vier van de laatste vijf wedstrijden in de Premier League en doet mee om de Europese tickets. Blikvanger is Dominic Calvert-Lewin, aan wie nog niet zo lang geleden nog sterk getwijfeld werd.",
-      "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/leeds-united-floreert-aan-de-hand-van-uitblinkende-spits-ik-was-al-afgeschreven",
-      "datum": "2026-12-06T11:29:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "'Club Brugge laatste kans voor Allegri, trainer weigert op te stappen'",
-      "samenvatting": "Het is crisis met een hoofdletter C bij Napoli, zoveel is duidelijk na de pijnlijke thuisnederlaag tegen Lecce . Volgens de Italiaanse sportkranten kan alleen een overwinning op Club Brugge in de Champions League de positie van trainer Massimiliano Allegri nog redden. Ook Sam Beukema en Noa Lang ...",
-      "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/lang-lichtpuntje-in-diepe-napoli-crisis-positie-allegri-wankelt",
-      "datum": "2026-12-06T10:37:33+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "VI Live: volg hier de loting voor de EK-kwalificatie 2028 met Oranje",
-      "samenvatting": "Zondag om 18.00 uur vindt de loting voor de EK-kwalificatie 2028 plaats. Het Nederlands elftal zal daar twee mogelijke groepen te horen krijgen: één voor als het de kwartfinale van de Nations League wint en één voor als het die verliest. Hoe dat exact zit, hoe de loting werkt en wat de potindelin...",
-      "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/vi-live-volg-hier-de-loting-voor-de-ek-kwalificatie-2028-met-oranje",
-      "datum": "2026-12-06T09:30:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Oranje ontloopt toplanden in jacht op EK-ticket: doe hier zelf de loting voor de kwalificatiepoule",
-      "samenvatting": "Het Nederlands elftal gaat komende zondag de koker in voor de EK-kwalificatie. De ploeg van bondscoach Xavi weet na de loting welke landen het treft tijdens de kwalificatie voor het eindtoernooi in het Verenigd Koninkrijk. Dit is alles wat je moet weten.",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/oranje-ontloopt-toplanden-in-jacht-op-ek-ticket-doe-hier-zelf-de-loting-voor-de-kwalificatiepoule~ab8a9e23/",
-      "datum": "2026-12-06T08:54:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Loting EK-kwalificatie komt eraan: dit is de potindeling",
-      "samenvatting": "Oranje leeft toe naar de loting van de EK-kwalificatie. Die wordt zondagavond om 18.00 uur verricht in Belfast. Nederland is een van de twaalf groepshoofden en ontloopt daardoor toplanden als Spanje, Engeland, Portugal, Frankrijk en Duitsland.",
-      "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/loting-ek-kwalificatie-komt-eraan-dit-is-de-potindeling",
-      "datum": "2026-12-06T08:00:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Na goed 2026 lijkt Oranje op de weg terug, maar examens voor WK 2027 zijn niet mals",
-      "samenvatting": "Het jaar 2026 zit er voor de Nederlandse voetbalsters op en was een succes. Kwalificatie voor het WK 2027 werd bereikt, ondertussen werd topland Frankrijk verslagen en langzaam maar zeker tekent zich een goed voetballende basiself af. Dat is een grote luxe, want na het desastreus verlopen EK 2025...",
-      "bron": "NOS Voetbal",
-      "link": "https://nos.nl/l/2642503",
-      "datum": "2026-12-06T05:00:02+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "‘Wij zijn gewoon heel erg fout geweest’: Leeuwinnen sluiten roerige week af met WK-ticket",
-      "samenvatting": "Met een cocktail van uiteenlopende emoties hebben de Oranje Leeuwinnen zich voor het WK van 2027 geplaatst. In de Galgenwaard lagen dolle vreugde en pijn nog dicht bij elkaar vanwege het n-woord-incident. In die chaos groeide de groep dichter naar elkaar toe. „Als je door het stof gaat, is het da...",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/wij-zijn-gewoon-heel-erg-fout-geweest-leeuwinnen-sluiten-roerige-week-af-met-wk-ticket~a6a29607/",
-      "datum": "2026-12-05T21:25:18+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Olislagers door het stof na racismerel, Brugts zag 'oprechte excuses en schaamte'",
-      "samenvatting": "Op de dag dat Oranje zich plaatste voor het WK 2027 in Brazilië, ging het toch nog over Instagramberichten uit 2017. In die berichten, die deze week opdoken, gebruikten enkele Oranje-internationals het n-woord onder een foto van Lynn Wilms. Marisa Olislagers was een van die spelers en reageerde o...",
-      "bron": "NOS Voetbal",
-      "link": "https://nos.nl/l/2642473",
-      "datum": "2026-12-05T20:06:44+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Feest in Galgenwaard! Oranje Leeuwinnen pakken via play-offs ticket voor WK voetbal",
-      "samenvatting": "De Oranje Leeuwinnen hebben zich in een feestelijke Galgenwaard geplaatst voor het WK voetbal in Brazilië. De 1-4 zege van afgelopen dinsdag werd op pakjesavond bekroond met een 3-0 overwinning.",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/feest-in-galgenwaard-oranje-leeuwinnen-pakken-via-play-offs-ticket-voor-wk-voetbal~ad48a053/",
-      "datum": "2026-12-05T18:48:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Oranje plaatst zich voor WK 2027 na nieuwe zege op Slovenië",
-      "samenvatting": "De Nederlandse voetbalsters hebben zich verzekerd van kwalificatie voor het WK 2027. Nadat Slovenië afgelopen dinsdag in de heenwedstrijd al met 1-4 was verslagen in de laatste play-offronde, volgde vanavond in Utrecht een nieuwe overwinning: 3-0. Zo sluiten de Oranje-internationals een roerige w...",
-      "bron": "NOS Voetbal",
-      "link": "https://nos.nl/l/2642457",
-      "datum": "2026-12-05T18:42:25+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Geen spits meer over: welk talent grijpt gouden kans bij de Oranje Leeuwinnen?",
-      "samenvatting": "De Oranje Leeuwinnen gaan zich naar alle verwachting vanavond plaatsen voor het WK voetbal. De wedstrijd tegen Slovenië zelf is een formaliteit na de 1-4 in het eerste duel, maar voor enkele speelsters is het óók een zeldzame kans om zich te bewijzen. „De fase dat we speelsters brengen om het bre...",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/geen-spits-meer-over-welk-talent-grijpt-gouden-kans-bij-de-oranje-leeuwinnen~ae96a119/",
-      "datum": "2026-12-05T13:00:30+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Sergio Agüero loopt vooruit op mogelijk voorzitterschap: oud-spits wil Memphis Depay naar Independiente halen",
-      "samenvatting": "Sergio Agüero wil Memphis Depay naar Independiente halen als hij tot voorzitter van de Argentijnse club wordt verkozen. Dat heeft de oud-voetballer laten weten aan verslaggevers uit zijn geboorteland.",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/sport/sergio-aguero-loopt-vooruit-op-mogelijk-voorzitterschap-oud-spits-wil-memphis-depay-naar-independiente-halen~acf1a3e3/",
-      "datum": "2026-12-05T10:43:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "PSV-smaakmaker Ruben van Bommel over zijn groei en zijn valkuil: 'Daar ben ik erg mee bezig'",
-      "samenvatting": "Razendsnel, lang, technisch en pas 22 jaar. Ruben van Bommel is één van de groeibriljanten van de eredivisie. Een gesprek over groei, zelfkritiek en leermeesters. „Mijn opa Bert heeft me hier genoeg op betrapt.’’",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/psv-smaakmaker-ruben-van-bommel-over-zijn-groei-en-zijn-valkuil-daar-ben-ik-erg-mee-bezig~a815ba52/",
-      "datum": "2026-12-05T07:11:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Van de Donk is weer gelukkig, maar WK is nog vraagteken: 'Vooruitkijken durf ik niet'",
-      "samenvatting": "Met haar 35 jaar is ze met enige afstand de oudste speler in de selectie van Oranje, maar wie Daniëlle van de Donk ziet voetballen, zou dat niet zeggen. Van de Donk is ook na 177 interlands 'gewoon' nog basisspeler van Oranje en kwam afgelopen dinsdag nog tot scoren tegen Slovenië. Toch is het ma...",
-      "bron": "NOS Voetbal",
-      "link": "https://nos.nl/l/2642345",
-      "datum": "2026-12-05T05:00:02+00:00",
-      "categorie": "oranje",
-      "hot": true,
-      "is_social": false
-    },
-    {
-      "titel": "Dure misser Donyell Malen: Oranje-spits faalt vanaf de stip en lijdt met AS Roma pijnlijke nederlaag",
-      "samenvatting": "Alles wat Donyell Malen de laatste maanden aanraakt verandert in goud bij AS Roma, maar vrijdagavond was dat niet het geval. De Nederlander miste een penalty tegen Bologna en kon daarmee een pijnlijke nederlaag niet voorkomen (1-0).",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/dure-misser-donyell-malen-oranje-spits-faalt-vanaf-de-stip-en-lijdt-met-as-roma-pijnlijke-nederlaag~adf8d44ee/",
-      "datum": "2026-12-04T21:38:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
       "is_social": false
     }
   ]
