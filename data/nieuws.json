@@ -1,103 +1,83 @@
 {
-  "laatste_update": "2026-12-09T18:43:40.474873+00:00",
-  "aantal_items": 10,
+  "laatste_update": "2026-12-10T20:38:25.308587+00:00",
+  "aantal_items": 8,
   "items": [
     {
-      "titel": "Van den Brom verklapt vervangers van geblesseerd Twente-trio",
-      "samenvatting": "John van den Brom windt er geen doekjes om. Het gehavende FC Twente moet het donderdag tegen AGF Aarhus doen zonder de geblesseerde basisspelers Bart van Rooij, Aske Adelgaard en Wout Weghorst. Van den Brom houdt het niet geheim en wees op de persconferentie al de vervangers aan.",
-      "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/van-den-brom-verklapt-vervangers-van-geblesseerd-twente-trio",
-      "datum": "2026-12-09T18:15:48+00:00",
-      "categorie": "oranje",
-      "hot": true,
-      "is_social": false
-    },
-    {
-      "titel": "Exact vier jaar geleden: wat nog niet iedereen weet van Nederland - Argentinië",
-      "samenvatting": "De briljante pass van Lionel Messi, de controversiële strafschop voor Argentinië, de late gelijkmaker van Wout Weghorst en de woede-aanval richting Louis van Gaal. Veel momenten uit de kwartfinale tussen Nederland en Argentinië zijn onderdeel van het nationale voetbalgeheugen. In deze VI Rebound ...",
-      "bron": "VI",
-      "link": "https://www.vi.nl/pro/exact-vier-jaar-geleden-wat-nog-niet-iedereen-weet-van-nederland-argentinie",
-      "datum": "2026-12-09T17:00:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Verbruggen looft mentor Ten Rouwelaar: 'Spreekt de taal van de keeper'",
-      "samenvatting": "Brighton &amp; Hove Albion is de grote verrassing van dit Premier League-seizoen. De club van de Zuid-Engelse kust heeft de minst gepasseerde defensie, en dat is vooral te danken aan doelman Bart Verbruggen. De international van Oranje wordt al sinds zijn vijftiende begeleid door Jelle ten Rouwel...",
-      "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/verbruggen-looft-mentor-ten-rouwelaar-spreekt-de-taal-van-de-keeper",
-      "datum": "2026-12-09T16:20:30+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "‘Bizarre datum’ voor Champions League-kraker van PSV: ‘Atlético en wij zijn naar elkaar toegegroeid’",
-      "samenvatting": "Atlético Madrid verdient het predikaat ‘vechtmachine’ nog steeds, maar heeft zich al lang ontwikkeld tot meer dan alleen dat. Tot die conclusie komt PSV-trainer Peter Bosz in aanloop naar de Champions League-kraker tegen de Spanjaarden.",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/bizarre-datum-voor-champions-league-kraker-van-psv-atletico-en-wij-zijn-naar-elkaar-toegegroeid~af52a60b/",
-      "datum": "2026-12-09T09:40:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Wat een stunt in München: Slavia Praag klopt Bayern in waar doelpuntenfestijn",
-      "samenvatting": "Bayern München heeft in eigen huis een zeldzame thuisnederlaag geleden in de Champions League. Tegen Slavia Praag, voorafgaand aan de wedstrijd de nummer 35 van de ranglijst, werd in een doelpuntenfestijn met 3-5 verloren. Bij Napoli en Manchester United waren Noa Lang en Joshua Zirkzee belangrij...",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/wat-een-stunt-in-munchen-slavia-praag-klopt-bayern-in-waar-doelpuntenfestijn~a248fb9b/",
-      "datum": "2026-12-08T22:01:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Zonder Lamine Yamal en Frenkie de Jong staat Raphinha op bij Barcelona in kraker tegen Manchester City",
-      "samenvatting": "Ook zonder de geblesseerde Frenkie de Jong en Lamine Yamal wist FC Barcelona de kraker tegen Manchester City te winnen: 2-1. In de slotfase zette Erling Haaland zijn ploeg nog op gelijke hoogte, maar een paar minuten later maakte Raphinha de verdiende winnende treffer in Camp Nou.",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/zonder-lamine-yamal-en-frenkie-de-jong-staat-raphinha-op-bij-barcelona-in-kraker-tegen-manchester-city~a08f93c1/",
-      "datum": "2026-12-08T21:51:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "AZ geeft in slotfase voorsprong weg tegen tiental en sneuvelt na strafschoppen in Youth League",
-      "samenvatting": "AZ Onder 19 is dinsdagavond uitgeschakeld in de Youth League. De Alkmaarders leken lang op weg naar een zege, maar konden een tegentreffer in de absolute slotfase niet voorkomen tegen de tien van Rangers: 1-1. De strafschoppen namen de Schotten vervolgens beter.",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/az-geeft-in-slotfase-voorsprong-weg-tegen-tiental-en-sneuvelt-na-strafschoppen-in-youth-league~a528dce1/",
-      "datum": "2026-12-08T19:27:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Cody Gakpo nadert rentree bij Liverpool, Ryan Gravenberch nog niet fit genoeg",
-      "samenvatting": "Oranje-international Cody Gakpo is dicht bij zijn rentree bij Liverpool. Trainer Andoni Iraola maakte dinsdag bekend dat de vleugelaanvaller zou meetrainen in de afsluitende training voor het Champions League-duel met FC Porto van woensdag. In die wedstrijd zou hij zijn rentree kunnen maken na ee...",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/cody-gakpo-nadert-rentree-bij-liverpool-ryan-gravenberch-nog-niet-fit-genoeg~a9025190/",
-      "datum": "2026-12-08T17:28:00+00:00",
-      "categorie": "oranje",
-      "hot": true,
-      "is_social": false
-    },
-    {
-      "titel": "Twente mist geblesseerde Adelgaard, Weghorst en Van Rooij in restant 2026",
-      "samenvatting": "FC Twente kan in de rest van 2026 niet meer beschikken over Aske Adelgaard, Wout Weghorst en Bart van Rooij. De drie basiskrachten kampen met blessureleed en het is nog onduidelijk hoe lang ze precies aan de kant staan. Vorige week liep ook Ruud Nijstad al een blessure op in de verloren bekerweds...",
+      "titel": "Tiental AZ pakt volle buit tegen Sturm Graz na late kopgoal Kovács",
+      "samenvatting": "AZ houdt na een overwinning op Sturm Graz nog volop zicht op rechtstreekse plaatsing voor de achtste finales in de Europa League. De Alkmaarders stonden donderdagavond lang met tien man na een tweede gele kaart voor Ro-Zangelo Daal, maar wonnen dankzij een late kopbal van invaller Bendegúz Kovács...",
       "bron": "NOS Voetbal",
-      "link": "https://nos.nl/l/2642886",
-      "datum": "2026-12-08T13:20:48+00:00",
+      "link": "https://nos.nl/l/2643233",
+      "datum": "2026-12-10T19:43:01+00:00",
       "categorie": "oranje",
-      "hot": true,
+      "hot": false,
       "is_social": false
     },
     {
-      "titel": "Oranjevrouwen vallen net buiten pot één tijdens WK-loting en treffen topland",
-      "samenvatting": "De Oranjevrouwen moeten het aankomende zomer op het WK voetbal in Brazilië in de groepsfase sowieso opnemen tegen een topland. Wereldvoetbalbond FIFA maakte vandaag bekend dat Oranje in pot twee zit bij de WK-loting. De potindeling is gebaseerd op de FIFA-wereldranglijst, die vandaag door de bond...",
+      "titel": "Malen troeft landgenoot Noslin af en pakt tweede individuele prijs van het jaar",
+      "samenvatting": "Donyell Malen heeft in de Serie A zijn tweede individuele prijs van het seizoen in de wacht gesleept. De spits van AS Roma is uitgeroepen tot Speler van de Maand november.",
+      "bron": "VI",
+      "link": "https://www.vi.nl/nieuws/malen-troeft-landgenoot-noslin-af-en-pakt-tweede-individuele-prijs-van-het-jaar",
+      "datum": "2026-12-10T18:03:11+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Neville doet suggestie voor ultieme, vijf jaar lang durende straf voor Man City",
+      "samenvatting": "Na het zien van de 958 pagina's lange aanklacht tegen Manchester City heeft Gary Neville een interessante suggestie voor een straf gedaan. De analyticus zou graag zien dat The Citizens vijf jaar lang met 25 tot 30 minpunten aan de Premier League beginnen.",
+      "bron": "VI",
+      "link": "https://www.vi.nl/video/neville-doet-suggestie-voor-ultieme-vijf-jaar-lang-durende-straf-voor-man-city",
+      "datum": "2026-12-10T17:21:00+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "‘Voor Merijn Zeeman is het hoog tijd voor een cursus omgaan met teleurstellingen’",
+      "samenvatting": "Merijn Zeeman kreeg een boete van de KNVB, maar de AZ-directeur ontstak ook als wielerbaas al eens in woede. AD-columnist en -journalist Sjoerd Mossou laat dagelijks zijn licht schijnen over de wereld van het (top)voetbal. Soms rechtstreeks vanuit de coulissen, soms door een heel persoonlijke bri...",
+      "bron": "AD Voetbal",
+      "link": "https://www.ad.nl/sport/voor-merijn-zeeman-is-het-hoog-tijd-voor-een-cursus-omgaan-met-teleurstellingen~af592adb/",
+      "datum": "2026-12-10T16:07:00+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "KNVB tikt Heerenveen-speler met bivakmuts op de vingers: ‘Bracht voetbalsport in diskrediet’",
+      "samenvatting": "De KNVB heeft SC Heerenveen-verdediger Oliver Braude berispt voor zijn gedrag na de Friese derby afgelopen zondag. De Noor vierde de zege (2-1) in het door vuurwerk geplaagde duel met Cambuur met een bivakmuts op het veld.",
+      "bron": "AD Voetbal",
+      "link": "https://www.ad.nl/voetbal/knvb-tikt-heerenveen-speler-met-bivakmuts-op-de-vingers-bracht-voetbalsport-in-diskrediet~af85502a/",
+      "datum": "2026-12-10T13:48:00+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Twee duels schorsing AZ-trainer Echteld en boete directeur Zeeman na beledigen arbitrage",
+      "samenvatting": "AZ-trainer Leeroy Echteld is door de KNVB voor twee wedstrijden geschorst na zijn gedrag in de slotfase van de competitiewedstrijd tegen PSV. Ook algemeen directeur Merijn Zeeman is gestraft, al bleef het voor hem bij een boete van 1.000 euro. Zowel Echteld als Zeeman misdroeg zich afgelopen zate...",
       "bron": "NOS Voetbal",
-      "link": "https://nos.nl/l/2642699",
-      "datum": "2026-12-07T10:48:06+00:00",
+      "link": "https://nos.nl/l/2643174",
+      "datum": "2026-12-10T11:51:37+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Van Bommel begrijpt niets van strafschopbeslissingen: 'Wij hadden moeten winnen'",
+      "samenvatting": "Lang leek het een frustrerende Champions League-avond te worden voor PSV, dat vooral worstelde tegen Atlético Madrid en met zichzelf. Tot de tegenvallende Ricardo Pepi in de 86ste minuut uit de rebound opeens een gaatje vond en 1-1 maakte. Op papier een prima uitslag tegen een sterke tegenstander...",
+      "bron": "NOS Voetbal",
+      "link": "https://nos.nl/l/2643120",
+      "datum": "2026-12-09T22:54:52+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "FC Porto bezorgt invaller Cody Gakpo met Liverpool flinke kater, Joey Veerman boekt late zege met Dortmund",
+      "samenvatting": "Liverpool heeft in de competitiefase van de Champions League een verrassende nederlaag geleden. De Engelsen kwamen op Anfield na een uur spelen op een 1-0-voorsprong tegen FC Porto, maar toch trok de ploeg van trainer Francesco Farioli met 1-2 aan het langste eind. Joey Veerman won diep in blessu...",
+      "bron": "AD Voetbal",
+      "link": "https://www.ad.nl/voetbal/fc-porto-bezorgt-invaller-cody-gakpo-met-liverpool-flinke-kater-joey-veerman-boekt-late-zege-met-dortmund~ac857276/",
+      "datum": "2026-12-09T21:59:00+00:00",
       "categorie": "oranje",
       "hot": false,
       "is_social": false
