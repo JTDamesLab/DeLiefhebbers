@@ -1,55 +1,75 @@
 {
-  "laatste_update": "2026-12-18T10:58:05.017153+00:00",
-  "aantal_items": 20,
+  "laatste_update": "2026-12-19T10:30:08.934979+00:00",
+  "aantal_items": 12,
   "items": [
     {
-      "titel": "Nieuwe datum gevonden voor ADO tegen Excelsior",
-      "samenvatting": "De competitieplanner van de KNVB heeft een nieuwe datum gevonden voor het Eredivisie-duel tussen ADO Den Haag en Excelsior. Dat duel zou eigenlijk gespeeld worden op zondag 6 december, maar werd afgelast. Nu staan beide clubs op 5 februari 2027 tegenover elkaar.",
+      "titel": "Xavi: 'Nederland heeft geen voetbalprobleem'",
+      "samenvatting": "Bondscoach Xavi Hernández legde in zijn eerste maanden bij het Nederlands elftal meer de nadruk op mentaliteit dan op voetbal. De Spanjaard verklaarde dat in het nieuwe Kerstnummer van VI .",
       "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/nieuwe-datum-gevonden-voor-ado-tegen-excelsior",
-      "datum": "2026-12-18T09:49:48+00:00",
+      "link": "https://www.vi.nl/nieuws/xavi-nederland-heeft-geen-voetbalprobleem",
+      "datum": "2026-12-19T07:09:39+00:00",
       "categorie": "oranje",
       "hot": false,
       "is_social": false
     },
     {
-      "titel": "Rondje KNVB Beker: trainerszoektocht Feyenoord en teleurstellend Ajax",
-      "samenvatting": "Alle achtste finales van de Eurojackpot KNVB Beker zijn bekend. Feyenoord en Ajax gaan het tegen elkaar opnemen en PSV mag zich opmaken voor een Eindhovens onderonsje. Genoeg te bespreken, en dus is het tijd voor een nieuw Rondje Eurojackpot KNVB Beker.",
+      "titel": "Reportage vanuit São Paulo: hoe Seedorf Corinthians uit het moeras trok",
+      "samenvatting": "Corinthians en Memphis Depay stevenden in Brazilië af op degradatie, totdat trainer Clarence Seedorf de topclub weer tot leven wekte. VI reisde naar São Paulo en maakte de ontknoping van een krankzinnig seizoen van dichtbij mee. ‘Álles is anders nu.’",
       "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/rondje-knvb-beker-trainerszoektocht-feyenoord-en-teleurstellend-ajax",
-      "datum": "2026-12-18T09:27:26+00:00",
+      "link": "https://www.vi.nl/pro/reportage-vanuit-sao-paulo-hoe-seedorf-corinthians-uit-het-moeras-trok",
+      "datum": "2026-12-19T07:00:00+00:00",
       "categorie": "oranje",
       "hot": false,
       "is_social": false
     },
     {
-      "titel": "KNVB maakt bekerprogramma bekend: Klassieker vroeg op woensdagavond",
-      "samenvatting": "De KNVB heeft het programma voor de achtste finale van de Eurojackpot KNVB Beker bekendgemaakt. De volgende bekerronde wordt halverwege januari afgewerkt. De Klassieker tussen Ajax en Feyenoord is op woensdag 13 januari.",
+      "titel": "Zoons Eyong Enoh kloppen op de deur bij NEC: 'Ik kom altijd kijken'",
+      "samenvatting": "Excelsior '31 ging donderdagavond ten onder in de Eurojackpot KNVB Beker tegen NEC. Opvallende aanwezige op sportpark De Koerbelt was oud-Ajacied Eyong Enoh, die zijn twee zoons kwam aanmoedigen. Bashan (19) en Joseph (18) Enoh maakten voor het eerst deel uit van de wedstrijdselectie van de Nijme...",
       "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/knvb-maakt-bekerprogramma-bekend-klassieker-vroeg-op-woensdagavond",
-      "datum": "2026-12-18T09:00:00+00:00",
+      "link": "https://www.vi.nl/nieuws/zoons-eyong-enoh-kloppen-op-de-deur-bij-nec-ik-kom-altijd-kijken",
+      "datum": "2026-12-19T06:30:00+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "De Jong wil na bewogen Oranje-jaar stempel drukken: 'Spelen in geest Cruijff en Van Gaal'",
+      "samenvatting": "Natuurlijk wil Nigel de Jong dat het Nederlands elftal het WK of EK wint. Maar misschien wel net zo belangrijk vindt hij het dat Oranje weer gaat voetballen in de geest van Johan Cruijff, Rinus Michels en Louis van Gaal. \"De ambitie is een grote prijs pakken, en de kwartfinales moeten we sowieso ...",
+      "bron": "NOS Voetbal",
+      "link": "https://nos.nl/l/2644597",
+      "datum": "2026-12-19T05:02:02+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Datalek bij KNVB, apps van sportbonden lagen plat door cyberincident",
+      "samenvatting": "Een leverancier die de websites van de KNVB beheert is getroffen door \"een cyberincident\". Dat meldt de voetbalbond op zijn website. Het cyberincident heeft geleid tot een datalek bij de voetbalbond. Het is niet duidelijk welke gegevens op straat zijn beland en op welke schaal. De KNVB heeft 1,2 ...",
+      "bron": "NOS Voetbal",
+      "link": "https://nos.nl/l/2644556",
+      "datum": "2026-12-18T18:29:02+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "Apps van Sportlink weer bereikbaar na cyberincident, sportwedstrijden kunnen doorgaan",
+      "samenvatting": "De apps van Sportlink zijn weer bereikbaar. Dat meldde de ICT-leverancier op de eigen website. Eerder waren de apps van Voetbal.nl, KNVB Wedstrijdzaken, de korfbalbond, handbalbond, waterpolobond en de Belgische hockeybond onbereikbaar.",
+      "bron": "AD Voetbal",
+      "link": "https://www.ad.nl/voetbal/apps-van-sportlink-weer-bereikbaar-na-cyberincident-sportwedstrijden-kunnen-doorgaan~a442ea5d/",
+      "datum": "2026-12-18T17:15:00+00:00",
+      "categorie": "oranje",
+      "hot": false,
+      "is_social": false
+    },
+    {
+      "titel": "PSV mist geblesseerde verdediger Yarek Gasiorowski tegen PEC Zwolle",
+      "samenvatting": "Koploper PSV mist zondag tegen PEC Zwolle verdediger Yarek Gasiorowski, die eerder deze week geblesseerd uitviel in de bekerwedstrijd tegen Vitesse. Peter Bosz: „Het schijnt gelukkig mee te vallen. De verwachting is dat hij er niet lang uit zal zijn.”",
+      "bron": "AD Voetbal",
+      "link": "https://www.ad.nl/voetbal/psv-mist-geblesseerde-verdediger-yarek-gasiorowski-tegen-pec-zwolle~a4f41e4e/",
+      "datum": "2026-12-18T13:43:34+00:00",
       "categorie": "oranje",
       "hot": true,
-      "is_social": false
-    },
-    {
-      "titel": "'Alleen Dumfries en Brahim zorgden voor sprankeling bij Real'",
-      "samenvatting": "Denzel Dumfries kreeg donderdag weer eens een kans bij Real Madrid en de Nederlandse rechtsback maakte indruk op de Spaanse media. Al vroeg in de wedstrijd verzorgde hij de openingstreffer in het bekeronderonsje met Real Ávila en ook daarna zorgde hij voor dreiging, luidt het oordeel in Spanje.",
-      "bron": "VI",
-      "link": "https://www.vi.nl/nieuws/dumfries-steelt-show-tegen-dappere-vierdeklasser-onverwachte-redder-van-real",
-      "datum": "2026-12-18T08:12:41+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "666 sjaals, een uitzinnige eekhoorn en een trotse vader bij Excelsior ‘31",
-      "samenvatting": "Excelsior ’31 was donderdag dicht bij een nieuwe stunt in het KNVB Bekertoernooi, maar moest buigen voor NEC. Toch overheerste vooral bij de verliezer van de avond trots, in tegenstelling tot de Nijmeegse winnaars. Hoe Excelsior ’31 zichzelf dit bekerseizoen op de kaart zette.",
-      "bron": "VI",
-      "link": "https://www.vi.nl/pro/666-sjaals-een-uitzinnige-eekhoorn-en-een-trotse-vader-bij-excelsior-31",
-      "datum": "2026-12-18T08:00:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
       "is_social": false
     },
     {
@@ -57,7 +77,7 @@
       "samenvatting": "Oranje-international Crysencio Summerville heeft het donderdagavond aan de stok gekregen met teamgenoot Ollie Watkins. Na de gewonnen competitiewedstrijd van Al-Hilal in Saoedi-Arabië raakten de twee in een stevige woordenwisseling verwikkeld.",
       "bron": "AD Voetbal",
       "link": "https://www.ad.nl/voetbal/ruzie-na-afloop-crysencio-summerville-botst-met-teamgenoot-trainer-moet-ingrijpen~a029cdba1/",
-      "datum": "2026-12-18T07:34:09+00:00",
+      "datum": "2026-12-18T07:34:00+00:00",
       "categorie": "oranje",
       "hot": false,
       "is_social": false
@@ -98,106 +118,6 @@
       "bron": "AD Voetbal",
       "link": "https://www.ad.nl/voetbal/knvb-schrapt-amateurduels-van-donderdag-na-technische-problemen~ab85bba6/",
       "datum": "2026-12-17T17:30:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Scott McTominay gaat helemaal door het lint: bekerduel Napoli ontaardt in knokpartij",
-      "samenvatting": "Her bekerduel tussen Napoli en Fiorentina liep woensdagavond helemaal uit de hand nadat Scott McTominay het aan de stok kreeg met verdediger Viery. Beide mannen moesten het veld met rood verlaten en McTominay deed dat ook nog eens met een bebloede lip. Noa Lang zag het allemaal vanaf de bank gebe...",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/scott-mctominay-gaat-helemaal-door-het-lint-bekerduel-napoli-ontaardt-in-knokpartij~a6e1cd974/",
-      "datum": "2026-12-17T09:56:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "37 landelijke stadionverboden voor Cambuur-fans na ongeregeldheden tijdens Friese derby",
-      "samenvatting": "Voetbalclub sc Cambuur Leeuwarden heeft in samenwerking met voetbalbond KNVB 37 landelijke stadionverboden uitgedeeld na de ongeregeldheden tijdens de Friese derby op bezoek bij sc Heerenveen. De wedstrijd op zondag 6 december in het Abe Lenstra Stadion in Heerenveen werd maar liefst drie keer ge...",
-      "bron": "NOS Voetbal",
-      "link": "https://nos.nl/l/2644309",
-      "datum": "2026-12-17T08:41:32+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Belgische voetbalbond onderneemt juridische stappen tegen FIFA in zaak-Balogun",
-      "samenvatting": "De Belgische voetbalbond onderneemt juridische stappen tegen de FIFA in de zaak-Balogun. De KBVB zegt geen bevredigende antwoorden te hebben gekregen op hun vragen, zo maakte de bond na de FIFA-raad in Doha bekend. Op het WK voetbal ontstond de nodige ophef rond de Amerikaanse voetballer Folarin ...",
-      "bron": "NOS Voetbal",
-      "link": "https://nos.nl/l/2644279",
-      "datum": "2026-12-16T22:41:27+00:00",
-      "categorie": "algemeen",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Matchwinner Quinten Timber loodst Crystal Palace naar halve finale League Cup",
-      "samenvatting": "Quinten Timber heeft Crystal Palace woensdagavond met zijn eerste doelpunt voor de club aan een plek in de halve finale van de League Cup geholpen. De Nederlandse middenvelder maakte vlak voor rust de enige treffer in het thuisduel met Sunderland: 1-0.",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/matchwinner-quinten-timber-loodst-crystal-palace-naar-halve-finale-league-cup~a05450dc/",
-      "datum": "2026-12-16T22:04:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "PSV heeft aan opleving van zes minuten genoeg tegen Vitesse, derby tegen stadsgenoot in volgende ronde",
-      "samenvatting": "PSV heeft zonder problemen de achtste finales van de Eurojackpot KNVB-beker bereikt. De ploeg van Peter Bosz was in eigen huis met 3-0 te sterk voor Vitesse. In de volgende ronde wacht een clash met stadsgenoot FC Eindhoven.",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/psv-heeft-aan-opleving-van-zes-minuten-genoeg-tegen-vitesse-derby-tegen-stadsgenoot-in-volgende-ronde~a842fd25/",
-      "datum": "2026-12-16T21:49:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Tweeling De Wit helpt AZ in KNVB-beker met late goal tegen amateurs Hoek",
-      "samenvatting": "AZ is door naar de achtste finales van het KNVB-bekertoernooi. De nummer vijf van de eredivisie won met 3-1 van de amateurs van HSV Hoek, mede door een laat doelpunt van de tweeling Hessel en Tycho de Wit. In de achtste finales stuit AZ op FC Utrecht. Makkelijk ging het allemaal niet voor AZ tege...",
-      "bron": "NOS Voetbal",
-      "link": "https://nos.nl/l/2644265",
-      "datum": "2026-12-16T21:09:04+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "AZ rekent na moeizaam duel in slotfase af met amateurclub Hoek en bekert verder",
-      "samenvatting": "Van harte ging het allerminst, maar titelverdediger AZ heeft zich woensdagavond verzekerd van de derde ronde van de Eurojackpot KNVB Beker. Op bezoek bij tweededivisionist Hoek viel door twee treffers in de slotfase pas laat de beslissing: 1-3.",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/az-rekent-na-moeizaam-duel-in-slotfase-af-met-amateurclub-hoek-en-bekert-verder~a7a86f65/",
-      "datum": "2026-12-16T20:57:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "Feyenoord boekt tegen GVVV eerste zege in twee maanden, clash met Ajax bij laatste zestien KNVB-beker",
-      "samenvatting": "De reeks van elf wedstrijden zonder winst kwam voor Feyenoord ten einde in Veenendaal. Na het vertrek van Giovanni van Bronckhorst leidde Sipke Hulshoff de Rotterdammers naar een 0-3 overwinning tegen GVVV. Dat het spel vaak niet om aan te gluren was, is voor even bijzaak.",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/feyenoord-boekt-tegen-gvvv-eerste-zege-in-twee-maanden-clash-met-ajax-bij-laatste-zestien-knvb-beker~a0165b40/",
-      "datum": "2026-12-16T19:41:00+00:00",
-      "categorie": "oranje",
-      "hot": false,
-      "is_social": false
-    },
-    {
-      "titel": "België nog niet klaar met zaak-Balogun: voetbalbond zet juridische stappen tegen FIFA",
-      "samenvatting": "De Belgische voetbalbond zet na het uitblijven van bevredigende antwoorden op vragen juridische stappen tegen de FIFA in de zaak-Balogun. Dat heeft de KBVB woensdag na de FIFA-raad in Doha in een persbericht bekendgemaakt.",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/belgie-nog-niet-klaar-met-zaak-balogun-voetbalbond-zet-juridische-stappen-tegen-fifa~a6c6bcb6/",
-      "datum": "2026-12-16T18:46:00+00:00",
-      "categorie": "algemeen",
-      "hot": true,
-      "is_social": false
-    },
-    {
-      "titel": "Van showman tot zondebok: in Napels ligt Noa Lang met de supporters overhoop",
-      "samenvatting": "Het had zo mooi kunnen zijn: showman Noa Lang bij Napoli, de club met de meest theatrale aanhang van Europa. Maar tot nu toe liggen de Oranje-international en de Napolitaanse supporters vooral met elkaar overhoop. Wat is er mis?",
-      "bron": "AD Voetbal",
-      "link": "https://www.ad.nl/voetbal/van-showman-tot-zondebok-in-napels-ligt-noa-lang-met-de-supporters-overhoop~a048a0f8/",
-      "datum": "2026-12-16T14:00:07+00:00",
       "categorie": "oranje",
       "hot": false,
       "is_social": false
